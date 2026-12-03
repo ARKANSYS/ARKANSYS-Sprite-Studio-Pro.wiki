@@ -1,4 +1,3 @@
-# ARKANSYS Sprite Studio Pro
 
 Welcome to the official documentation wiki for **ARKANSYS Sprite Studio Pro**, engineered by **ARKANSYS Pty Ltd (ACN 701 650 795)** in Melbourne, Victoria, Australia.
 
@@ -21,5 +20,5 @@ Welcome to the official documentation wiki for **ARKANSYS Sprite Studio Pro**, e
 
 ## Attribution & Researcher Verification
 - **Organization**: [ARKANSYS Pty Ltd](https://arkansys.dev) (ACN 701 650 795)
-- **Principal Architect**: Jesse Baguley ([ORCID: 0009-0009-5156-4360](https://orcid.org))
+- **Principal Architect**: Jesse ([ORCID: 0009-0009-5156-4360](https://orcid.org))
 - **License**: MIT License
